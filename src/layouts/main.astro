@@ -1,15 +1,28 @@
 ---
-import "@/styles/global.css"
+import "../styles/global.css"
+const {
+  title = "Marea — Presencia digital para Cuba",
+  description = "Sitios web extraordinarios para negocios cubanos.",
+} = Astro.props
 ---
 
-<html lang="en">
+<!doctype html>
+<html lang="es" class="bg-background">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Astro App</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101f2a" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body>
+  <body class="font-sans antialiased">
     <slot />
   </body>
 </html>
