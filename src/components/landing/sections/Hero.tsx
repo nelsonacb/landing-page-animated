@@ -42,15 +42,15 @@ export function Hero() {
             variants={rise}
             className="mb-7 flex items-center gap-3 text-xs font-semibold tracking-[.25em] text-white/80 uppercase"
           >
-            <span className="h-px w-10 bg-[#e36f4c]" /> Estudio digital · La
-            Habana, Cuba
+            <span className="h-px w-10 bg-[#20B6A5]" /> Estudio digital
+            independiente
           </motion.p>
 
           <motion.h1
             variants={rise}
             className="display max-w-4xl text-5xl leading-[1.04] font-semibold tracking-[-.065em] text-balance sm:text-6xl md:text-8xl"
           >
-            Tu negocio merece <span className="text-[#f1a17d]">sentirse</span>{" "}
+            Tu negocio merece <span className="text-[#20B6A5]">sentirse</span>{" "}
             inolvidable.
           </motion.h1>
 
@@ -64,9 +64,9 @@ export function Hero() {
             </p>
             <a
               href="#servicios"
-              className="group inline-flex w-fit items-center gap-3 rounded-full bg-[#e36f4c] px-6 py-4 text-sm font-semibold text-white transition hover:bg-[#d65e3b]"
+              className="group inline-flex w-fit items-center gap-3 rounded-full bg-[#20B6A5] px-6 py-4 text-sm font-semibold text-white transition hover:bg-[#189688]"
             >
-              Descubre Marea{" "}
+              Descubre Auge Digital{" "}
               <ArrowDown
                 size={16}
                 className="transition-transform group-hover:translate-y-1"

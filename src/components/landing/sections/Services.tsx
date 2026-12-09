@@ -103,7 +103,7 @@ export function Services() {
           {/* 04 — Acompañamiento */}
           <Reveal
             delay={0.12}
-            className="relative flex min-h-70 flex-col justify-between overflow-hidden rounded-3xl bg-[#e36f4c] p-7 text-white md:col-span-7 md:p-9"
+            className="relative flex min-h-70 flex-col justify-between overflow-hidden rounded-3xl bg-[#20B6A5] p-7 text-white md:col-span-7 md:p-9"
           >
             <div className="absolute -top-24 -right-10 h-72 w-72 rounded-full border border-white/20" />
             <div className="absolute -top-16 -right-2 h-56 w-56 rounded-full border border-white/20" />

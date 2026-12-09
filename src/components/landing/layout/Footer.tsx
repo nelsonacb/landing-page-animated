@@ -4,18 +4,21 @@ export function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-5 sm:flex-row sm:items-center">
         <a
           href="#inicio"
-          className="display flex items-center gap-2 text-lg font-extrabold tracking-[-.06em]"
+          className="display flex items-center gap-2 text-xl font-extrabold tracking-[-.06em]"
+          aria-label="Auge Digital, inicio"
         >
-          <span className="grid size-7 place-items-center rounded-full bg-[#e36f4c] text-xs">
-            m.
-          </span>
-          marea
+          <img
+            src="/images/logo.png"
+            alt="Logo Auge Digital"
+            width={32}
+            height={32}
+            className="size-8 rounded-full object-cover"
+          />
+          Auge Digital
         </a>
-        <p className="text-sm text-white/55">
-          Estudio digital independiente · La Habana, Cuba
-        </p>
-        <p className="text-xs text-white/45">
-          © {new Date().getFullYear()} Marea. Hecho con intención.
+        <p className="text-sm text-white/55">Estudio digital independiente.</p>
+        <p className="text-xs text-white/45" id="year">
+          © {new Date().getFullYear()} Auge Digital. Hecho con intención.
         </p>
       </div>
     </footer>

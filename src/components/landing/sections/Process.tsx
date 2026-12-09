@@ -14,7 +14,7 @@ export function Process() {
           </h2>
           <a
             href="#contacto"
-            className="mt-8 inline-flex items-center gap-2 border-b border-[#e36f4c] pb-2 text-sm font-semibold"
+            className="mt-8 inline-flex items-center gap-2 border-b border-[#20B6A5] pb-2 text-sm font-semibold"
           >
             Conversemos de tu proyecto <ArrowRight size={16} />
           </a>

@@ -3,7 +3,7 @@ import { Reveal } from "../motion/Reveal"
 import { SectionLabel } from "@/components/ui/SectionLabel"
 
 const WHATSAPP_URL =
-  "https://wa.me/5350000000?text=Hola%2C%20quiero%20hablar%20sobre%20una%20web%20para%20mi%20negocio"
+  "https://wa.me/5359120806?text=Hola%2C%20quiero%20hablar%20sobre%20una%20web%20para%20mi%20negocio"
 
 export function Contact() {
   return (

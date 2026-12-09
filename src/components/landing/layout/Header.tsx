@@ -11,12 +11,16 @@ export function Header() {
         <a
           href="#inicio"
           className="display flex items-center gap-2 text-xl font-extrabold tracking-[-.06em]"
-          aria-label="Marea, inicio"
+          aria-label="Auge Digital, inicio"
         >
-          <span className="grid size-8 place-items-center rounded-full bg-[#e36f4c] text-sm text-white">
-            m.
-          </span>
-          marea
+          <img
+            src="/images/logo.png"
+            alt="Logo Auge Digital"
+            width={32}
+            height={32}
+            className="size-8 rounded-full object-cover"
+          />
+          Auge Digital
         </a>
 
         <nav
@@ -36,7 +40,7 @@ export function Header() {
 
         <a
           href={CTA_HREF}
-          className="hidden items-center gap-2 rounded-full border border-white/35 px-5 py-2.5 text-sm transition hover:bg-white hover:text-[#172a35] md:flex"
+          className="hidden items-center gap-2 rounded-full border border-white/35 px-5 py-2.5 text-sm md:flex"
         >
           Hablemos <ArrowUpRight size={15} />
         </a>

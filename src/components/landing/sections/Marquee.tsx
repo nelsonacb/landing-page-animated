@@ -17,7 +17,7 @@ export function Marquee() {
                 <span className="display text-2xl font-medium tracking-tight">
                   {item}
                 </span>
-                <span className="size-2 rounded-full bg-[#e36f4c]" />
+                <span className="size-2 rounded-full bg-[#20B6A5]" />
               </span>
             ))}
           </div>
