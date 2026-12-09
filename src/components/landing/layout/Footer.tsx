@@ -18,7 +18,7 @@ export function Footer() {
         </a>
         <p className="text-sm text-white/55">Estudio digital independiente.</p>
         <p className="text-xs text-white/45" id="year">
-          © {new Date().getFullYear()} Auge Digital. Hecho con intención.
+          © {new Date().getFullYear()} Auge Digital. Hazte ver.
         </p>
       </div>
     </footer>
